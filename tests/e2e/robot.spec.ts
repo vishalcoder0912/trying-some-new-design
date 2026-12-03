@@ -43,3 +43,17 @@ test('reduced-motion keeps message accessible without a scroll sequence', async 
   await expect(page.locator('.robot-stage')).toHaveAttribute('data-delivery-stage', 'read')
   await expect(page.getByRole('button', {name: /Receive the note/})).toHaveCount(0)
 })
+
+test('robot follows the journeys and preserves the following homepage sections', async ({ page }) => {
+  await page.goto('/')
+  const order = await page.locator('#robot-delivery').evaluate(el => ({
+    previous: el.previousElementSibling?.className,
+    next: el.nextElementSibling?.className,
+    hasFaq: Boolean(document.querySelector('.faq-section')),
+    hasCta: Boolean(document.querySelector('.cta-section')),
+  }))
+  expect(order.previous).toContain('journey-section')
+  expect(order.next).toContain('articles-section')
+  expect(order.hasFaq).toBe(true)
+  expect(order.hasCta).toBe(true)
+})

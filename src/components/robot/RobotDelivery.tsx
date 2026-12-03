@@ -34,7 +34,15 @@ const captions = {
   read: 'A message just for you.',
 } as const
 
-export default function RobotDelivery({ paused, reduced }: { paused: boolean; reduced: boolean }) {
+export default function RobotDelivery({ paused = false, reduced: reducedOverride }: { paused?: boolean; reduced?: boolean } = {}) {
+  const [systemReduced, setSystemReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+  const reduced = reducedOverride ?? systemReduced
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const update = () => setSystemReduced(query.matches)
+    query.addEventListener('change', update)
+    return () => query.removeEventListener('change', update)
+  }, [])
   const section = useRef<HTMLElement>(null)
   const stageEl = useRef<HTMLDivElement>(null)
   const progress = useRef(0)

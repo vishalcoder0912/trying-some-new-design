@@ -56,3 +56,14 @@ A sticky, scroll-driven scene lets a small original Three.js robot approach, hol
 Edit **`src/data/robotLetter.ts`** to customise the title, greeting, paragraphs, and sign-off. The sample text is intentionally a placeholder. The Three.js scene is loaded lazily near the section and pauses rendering offscreen.
 
 Browser tests exercise the forward and reverse handoff, button controls, and reduced-motion mode.
+
+### Add only Pip to another existing React page
+
+Pip is a standalone component. You do not need to replace your current homepage or its animations. Install the runtime and TypeScript definitions in that project:
+
+```bash
+npm install three
+npm install -D @types/three
+```
+
+Bring over `src/components/robot/`, `src/data/robotLetter.ts` and `src/utils/deliveryMotion.ts`. Import the component and render `<RobotDelivery />` immediately after your existing journeys/testimonials section (use the correct relative import from your page). No changes to the existing sections or animations are needed. The scroll-pinned stage needs a parent whose overflow does not establish a separate scroll container. The standalone component respects the visitor's reduced-motion preference automatically.
