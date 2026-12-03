@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" role="img" aria-label="Illustrated engineering practitioner">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#a9b7c3"/><stop offset="1" stop-color="#708d9c"/></linearGradient><linearGradient id="skin" x2=".7" y2="1"><stop stop-color="#cda183"/><stop offset="1" stop-color="#a57458"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0h600v660H0z"/><circle cx="300" cy="278" r="222" fill="#dce7e6" opacity=".43"/><g stroke="#ecf2eb" opacity=".30" fill="none"><path d="M54 133h120v83H54zM430 391h114v100H430zM54 133l120 83m-120 0 120-83"/><path d="M0 540 600 120M0 600 600 180"/></g>
+<path d="M73 660c17-148 102-232 222-232s207 84 232 232" fill="#273b48"/><path d="M242 413h115l39 50-96 135-94-135z" fill="#cedbd9"/><path d="M262 362h80v94q-42 42-80 0z" fill="#ad795d"/>
+<path d="M183 207c0-105 53-167 121-167 76 0 124 68 121 167l-11 69H190z" fill="#263239"/>
+<ellipse cx="191" cy="275" rx="23" ry="39" fill="#b98565"/><ellipse cx="409" cy="275" rx="23" ry="39" fill="#b98565"/><path d="M204 188c13-67 50-101 98-101 58 0 94 46 98 110v106c0 74-43 120-100 120s-100-47-100-120z" fill="url(#skin)"/>
+<path d="M196 208c-13-84 16-139 78-156 75-21 142 29 149 115l-20 39-19-70-37 18-20-30-42 25-29-20-45 32z" fill="#253138"/>
+<path d="M207 250h85v46h-85zM308 250h85v46h-85zM292 263h16" stroke="#314550" stroke-width="6" fill="#d6ecec" fill-opacity=".23" stroke-linejoin="round"/>
+<ellipse cx="249" cy="270" rx="8" ry="10" fill="#263239"/><ellipse cx="350" cy="270" rx="8" ry="10" fill="#263239"/><path d="M300 272l-9 38 13 2" stroke="#98684e" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M220 320q16 91 80 91t80-91q-13 37-43 39h-74q-32-2-43-39" fill="#34444a"/><path d="M272 337q27 16 57 0" stroke="#87504d" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="m230 442 70 62 70-62 24 39-94 114-94-114" fill="#cedbd9"/><path d="M299 505v150" stroke="#83999c" stroke-width="2"/>
+<text x="36" y="32" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="2" fill="#263b48">ENGINEERING / SYSTEMS</text><path d="M535 43l-15 15 15 15m10-30 15 15-15 15" stroke="#263b48" stroke-width="2" fill="none"/>
+</svg>

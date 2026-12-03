@@ -67,3 +67,7 @@ npm install -D @types/three
 ```
 
 Bring over `src/components/robot/`, `src/data/robotLetter.ts` and `src/utils/deliveryMotion.ts`. Import the component and render `<RobotDelivery />` immediately after your existing journeys/testimonials section (use the correct relative import from your page). No changes to the existing sections or animations are needed. The scroll-pinned stage needs a parent whose overflow does not establish a separate scroll container. The standalone component respects the visitor's reduced-motion preference automatically.
+
+### Interactive mentorship profiles
+
+The three practitioner cards transition in place into a split profile (portrait on the left, role and example mentoring information on the right) replacing the original row, not opening a panel below it. A FLIP transform animates the selected card to the profile portrait. The desktop scroll position stays unchanged; Lenis aligns the same section on narrow screens only when needed. The profile switcher changes between practitioners without returning to the cards. On small screens the compact portrait and role heading remain side by side, controls are visible at the top, and longer information flows at full width below. Shorter touch-friendly animations and scoped Lenis alignment avoid delayed scroll jumps. Escape or the close button restores the card view. The images and roles are illustrative, not actual named mentors. Edit `src/components/mentor/mentorData.ts` and replace the images in `public/mentors/` with approved staff portraits when ready.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" role="img" aria-label="Illustrated product practitioner">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c8dbb8"/><stop offset="1" stop-color="#80a58b"/></linearGradient><linearGradient id="skin" x2=".5" y2="1"><stop stop-color="#f2c4a2"/><stop offset="1" stop-color="#c58b72"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0h600v660H0z"/><circle cx="300" cy="285" r="222" fill="#f0edcf" opacity=".4"/><path d="M0 540 600 120M0 600 600 180" stroke="#edf3e2" opacity=".35" stroke-width="1"/>
+<path d="M90 660c10-160 79-239 210-239 130 0 207 79 223 239" fill="#233f36"/><path d="M224 422h150l30 89-104 115-105-115z" fill="#f0e6c8"/><path d="M260 364h82v100q-41 42-82 0z" fill="#c58b72"/>
+<path d="M173 193c4-106 61-162 130-162 81 0 138 76 133 174l-25 138-54 49H238l-54-58z" fill="#283932"/>
+<ellipse cx="186" cy="274" rx="25" ry="40" fill="#da9d80"/><ellipse cx="414" cy="274" rx="25" ry="40" fill="#da9d80"/>
+<path d="M202 205c8-74 48-119 98-119 62 0 102 61 103 128v91c0 66-44 118-102 118s-102-52-102-118z" fill="url(#skin)"/>
+<path d="M196 219c-17-83 20-151 83-170 65-20 137 20 151 116-52-6-99-36-126-76-22 56-59 94-108 130z" fill="#263a32"/>
+<path d="M225 239q23-13 47-4M329 235q25-13 49 3" fill="none" stroke="#60493e" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="250" cy="264" rx="9" ry="12" fill="#263a32"/><ellipse cx="350" cy="264" rx="9" ry="12" fill="#263a32"/><path d="M300 268l-8 39 14 2" stroke="#b67d65" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M268 338q32 30 64-1" stroke="#9d5e5e" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="215" cy="317" r="8" fill="#e2b86c"/><circle cx="385" cy="317" r="8" fill="#e2b86c"/>
+<path d="M221 435 300 491 379 435 398 485 300 570 201 485" fill="#f0e6c8"/><path d="M300 491v137" stroke="#c9bda0" stroke-width="2"/><circle cx="300" cy="560" r="4" fill="#a1977e"/>
+<text x="36" y="32" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="2" fill="#253d32">PRODUCT / DISCOVERY</text><path d="M535 43v30m-15-15h30" stroke="#233f36" stroke-width="2"/>
+</svg>
